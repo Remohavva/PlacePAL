@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1958813_campus_0.ReadinessCalculator</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>ReadinessCalculator</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ReadinessCalculator = Class.create();
+
+ReadinessCalculator.prototype = {
+
+    initialize: function() {},
+
+    calculateScore: function(studentSysId) {
+
+        var score = 0;
+
+        var gr = new GlideRecord('x_1958813_campus_0_student_profile');
+
+        if (gr.get(studentSysId)) {
+
+            if (gr.cgpa >= 8)
+                score += 50;
+
+            if (gr.resume_uploaded)
+                score += 20;
+
+            if (!gs.nil(gr.github_url))
+                score += 15;
+
+            if (!gs.nil(gr.linkedin_url))
+                score += 15;
+        }
+
+        return score;
+    },
+
+    getReadinessLevel: function(score) {
+
+        if (score >= 75)
+            return "Ready";
+
+        if (score >= 50)
+            return "Developing";
+
+        return "Not Ready";
+    },
+    getRiskLevel: function(score) {
+
+        if (score >= 75)
+            return "Low";
+
+        if (score >= 50)
+            return "Medium";
+
+        return "High";
+    },
+
+    type: 'ReadinessCalculator'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 08:59:30</sys_created_on>
+        <sys_id>8fb615da832d03145711b9c6feaad301</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>ReadinessCalculator</sys_name>
+        <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+        <sys_update_name>sys_script_include_8fb615da832d03145711b9c6feaad301</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-21 04:42:16</sys_updated_on>
+    </sys_script_include>
+</record_update>

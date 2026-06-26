@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="184297fb83e14f145711b9c6feaad3f2" label="Placement History" max_length="40" name="x_1958813_campus_0_placement_history" type="collection">
+        <element label="Company" max_length="32" name="company" reference="x_1958813_campus_0_company" type="reference"/>
+        <element label="Drive" max_length="32" name="drive" reference="x_1958813_campus_0_placement_drive" type="reference"/>
+        <element label="Student Profile" max_length="32" name="student_profile" reference="x_1958813_campus_0_student_profile" type="reference"/>
+        <element label="Placement Date" max_length="40" name="placement_date" type="glide_date"/>
+        <element label="Job Role" max_length="40" name="job_role" type="string"/>
+        <element label="Package" max_length="38" name="package" type="decimal"/>
+        <index name="index">
+            <element name="company"/>
+        </index>
+        <index name="index2">
+            <element name="drive"/>
+        </index>
+        <index name="index3">
+            <element name="student_profile"/>
+        </index>
+    </element>
+</database>

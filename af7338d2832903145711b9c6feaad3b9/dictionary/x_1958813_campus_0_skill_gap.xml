@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="494ed1da836d03145711b9c6feaad3ba" label="Skill Gap" max_length="40" name="x_1958813_campus_0_skill_gap" type="collection">
+        <element label="Recommended Action" max_length="40" name="recommended_action" type="string"/>
+        <element label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Resolved" sequence="2" value="resolved"/>
+                <element inactive_on_update="false" label="Open" sequence="0" value="open"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+            </choice>
+        </element>
+        <element label="Severity" max_length="40" name="severity" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+            </choice>
+        </element>
+        <element label="Skill Name" max_length="40" name="skill_name" type="string"/>
+        <element label="Student Profile" max_length="32" name="student_profile" reference="x_1958813_campus_0_student_profile" type="reference"/>
+        <index name="index">
+            <element name="student_profile"/>
+        </index>
+    </element>
+</database>

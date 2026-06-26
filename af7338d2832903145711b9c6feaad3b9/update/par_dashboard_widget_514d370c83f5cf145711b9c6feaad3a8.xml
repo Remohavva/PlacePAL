@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="par_dashboard_widget">
+    <par_dashboard_widget action="INSERT_OR_UPDATE">
+        <canvas display_value="">2a58b70083f5cf145711b9c6feaad3e7</canvas>
+        <component display_value="Column">2bd5dc19a7ad083941b7c992a966dd78</component>
+        <component_props>{"filterConfigurations":[],"showDataLabels":false,"disableTooltip":false,"showClosestSeriesOnHover":false,"showXGrid":false,"showDateRangeByDefault":false,"showYGrid":true,"hideYAxis0":false,"yAxis0Position":"left","hideYAxis1":false,"yAxis1Position":"right","hideYAxis2":false,"yAxis2Position":"right","hideYAxis3":false,"yAxis3Position":"right","hideYAxis4":false,"yAxis4Position":"right","showLegend":true,"showLegendValue":false,"legendPosition":"bottom","legendHorizontalAlignment":"center","legendExpandToFit":false,"yAxisStyle":"default","lineStrokeWidth":"2","chartVariation":"stacked","extensionType":"bar","showContinuousLine":true,"showMarkers":false,"newReporting":false,"enableAddZerosAtApi":true,"additionalGroupByConfig":[],"showHeader":true,"showTotalAggregate":false,"showSubAggregate":false,"showFirstGroupAggregate":false,"showSecondGroupAggregate":false,"hideMatrixAggregate":false,"wrapTitle":false,"showLoadingIndicator":false,"showHeaderSeparator":false,"contextMenuActions":[],"headingLevel":2,"showBorder":true,"bareBorder":false,"telemetry":null,"showDataPassthrough":false,"showAdditionalGroupBySelector":false,"allowAdditionalGroupByPerMetric":true,"sortByOrder":"","showChange":null,"showChangePercentage":null,"showTarget":false,"showForecast":false,"showForecastRange":false,"showTrend":false,"showConfidenceBand":false,"showGapPercentage":null,"showSparkline":null,"showMetricLabel":null,"showThreshold":false,"showComment":false,"followFilters":true,"showFilterIcon":true,"enableRealTimeUpdate":null,"enableDrilldown":true,"enableClickAndStay":false,"showDataTable":false,"enableCustomEmptyState":false,"emptyStateIllustration":"no-data","emptyStateHeading":"No data available.","emptyStateHeadingLevel":3,"emptyStateContent":"There are no scores available for the selected criteria. Contact your admin for more info.","emptyStateAlignment":"vertical-centered","hideDevSettings":false,"configPropModifiers":{},"showMaximumRange":false,"allowChangeDateRange":false,"applyDateRange":false,"numberOfPeriods":3,"showAbsolutePeriod":false,"scoreType":"latest","showChangeFrom":null,"useCurrentDateForEnd":false,"period":null,"useDataCache":false,"cacheExpirationTime":0,"showCacheTime":true,"dateFormat":"default","showRefresh":true,"showFilterAsSeparateSeries":false,"userInfo":"@context.session.user","sharedContext":{},"colors":{},"componentId":"mgk6e4q0","filterPerMetric":[],"sortBy":"","configVersion":"23.0.0-ci-SNAPSHOT","rangesConfig":{},"colorConfig":{"type":"default"},"dataSources":[{"isDatabaseView":false,"allowRealTime":true,"label":"Drive Recommendations","sourceType":"table","tableOrViewName":"x_1958813_campus_0_drive_recommendations","filterQuery":"","preferredVisualizations":["d24d53f60350de7a652caf3188a46ed2"],"id":"dGFibGV4XzE5NTg4MTNfY2FtcHVzXzBfZHJpdmVfcmVjb21tZW5kYXRpb25zMTc4MjQ1ODg4MTk1OQ==","dataCategories":["trend","group","simple"]}],"trendBy":{"trendByFrequency":"date","trendByMinuteInterval":null,"trendByFields":[{"field":"sys_created_on","metric":"ZEdGaWJHVjRYekU1TlRnNE1UTmZZMkZ0Y0hWelh6QmZaSEpwZG1WZmNtVmpiMjF0Wlc1a1lYUnBiMjV6TVRjNE1qUTFPRGc0TVRrMU9RPT0xNzgyNDU4ODg3NDk0"}]},"metrics":[{"dataSource":"dGFibGV4XzE5NTg4MTNfY2FtcHVzXzBfZHJpdmVfcmVjb21tZW5kYXRpb25zMTc4MjQ1ODg4MTk1OQ==","id":"ZEdGaWJHVjRYekU1TlRnNE1UTmZZMkZ0Y0hWelh6QmZaSEpwZG1WZmNtVmpiMjF0Wlc1a1lYUnBiMjV6TVRjNE1qUTFPRGc0TVRrMU9RPT0xNzgyNDU4ODg3NDk0","aggregateFunction":"COUNT","numberFormat":{"customFormat":false},"axisId":"primary"}]}</component_props>
+        <h>14</h>
+        <name>Drive Recommendation Analysis</name>
+        <stored_component display_value="Drive Recommendation Analysis">2f2d77c883f5cf145711b9c6feaad3c6</stored_component>
+        <sys_class_name>par_dashboard_widget</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 07:28:44</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>514d370c83f5cf145711b9c6feaad3a8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Drive Recommendation Analysis</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+        <sys_update_name>par_dashboard_widget_514d370c83f5cf145711b9c6feaad3a8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 07:28:44</sys_updated_on>
+        <visualization/>
+        <w>15</w>
+        <widget_props/>
+        <x>17</x>
+        <y>0</y>
+    </par_dashboard_widget>
+</record_update>

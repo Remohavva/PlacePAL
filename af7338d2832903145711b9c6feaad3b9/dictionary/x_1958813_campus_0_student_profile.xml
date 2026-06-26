@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="19047816832903145711b9c6feaad318" label="Student Profile" max_length="40" name="x_1958813_campus_0_student_profile" type="collection">
+        <element label="Risk Level" max_length="40" name="risk_level" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Low" sequence="0" value="low"/>
+                <element inactive_on_update="false" label="High" sequence="2" value="high"/>
+                <element inactive_on_update="false" label="Medium" sequence="1" value="medium"/>
+            </choice>
+        </element>
+        <element label="Readiness Score" max_length="40" name="readiness_score" type="integer"/>
+        <element label="Last Calculated" max_length="40" name="last_calculated" type="string"/>
+        <element label="Graduation Year" max_length="40" name="graduation_year" type="integer"/>
+        <element label="CGPA" max_length="38" name="cgpa" type="decimal"/>
+        <element label="Recommended Drives" max_length="40" name="recommended_drives" type="string"/>
+        <element label="Career Advice" max_length="40" name="career_advice" type="html"/>
+        <element choice="3" label="Branch" max_length="40" name="branch" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="ECE" sequence="5" value="ece"/>
+                <element inactive_on_update="false" label="CSD" sequence="2" value="csd"/>
+                <element inactive_on_update="false" label="CSE" sequence="0" value="cse"/>
+                <element inactive_on_update="false" label="EEE" sequence="6" value="eee"/>
+                <element inactive_on_update="false" label="CIVIL" sequence="3" value="civil"/>
+                <element inactive_on_update="false" label="CSIT" sequence="7" value="csit"/>
+                <element inactive_on_update="false" label="MECH" sequence="4" value="mech"/>
+                <element inactive_on_update="false" label="CSM" sequence="1" value="csm"/>
+                <element inactive_on_update="false" label="H&amp;S" sequence="8" value="h_s"/>
+            </choice>
+        </element>
+        <element label="Github URL" max_length="1024" name="github_url" type="url"/>
+        <element label="Active Interventions" max_length="40" name="active_interventions" type="integer"/>
+        <element label="Placement Readiness" max_length="40" name="placement_readiness" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Ready" sequence="0" value="ready"/>
+                <element inactive_on_update="false" label="Not Ready" sequence="1" value="not_ready"/>
+                <element inactive_on_update="false" label="Developing" sequence="2" value="developing"/>
+            </choice>
+        </element>
+        <element label="Student" max_length="32" name="student" reference="sys_user" type="reference"/>
+        <element label="Package Offered" max_length="38" name="package_offered" type="decimal"/>
+        <element label="Job Role" max_length="40" name="job_role" type="string"/>
+        <element label="Placement Status" max_length="40" name="placement_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Selected" sequence="6" value="selected"/>
+                <element inactive_on_update="false" label="Not Eligible" sequence="3" value="not_eligible"/>
+                <element inactive_on_update="false" label="Eligible" sequence="2" value="eligible"/>
+                <element inactive_on_update="false" label="Placed" sequence="0" value="placed"/>
+                <element inactive_on_update="false" label="Rejected" sequence="7" value="rejected"/>
+                <element inactive_on_update="false" label="Applied" sequence="4" value="applied"/>
+                <element inactive_on_update="false" label="Not Placed" sequence="1" value="not_placed"/>
+                <element inactive_on_update="false" label="Interview Scheduled" sequence="5" value="interview_scheduled"/>
+            </choice>
+        </element>
+        <element label="Placement Date" max_length="40" name="placement_date" type="glide_date"/>
+        <element label="Roll Number" max_length="40" name="roll_number" type="string"/>
+        <element label="Total Certifications" max_length="40" name="total_certifications" type="integer"/>
+        <element label="LinkedIn URL" max_length="1024" name="linkedin_url" type="url"/>
+        <element attributes="edge_encryption_enabled=true" default="javascript:global.getNextObjNumberPadded();" label="Number" max_length="40" name="number" type="string"/>
+        <element label="Company Placed" max_length="32" name="company_placed" reference="x_1958813_campus_0_company" type="reference"/>
+        <element label="Resume Uploaded" max_length="40" name="resume_uploaded" type="boolean"/>
+        <element label="Average Assessment Score" max_length="38" name="average_assessment_score" type="decimal"/>
+        <element label="Open Skill Gaps" max_length="40" name="open_skill_gaps" type="integer"/>
+        <index name="index">
+            <element name="student"/>
+        </index>
+    </element>
+</database>

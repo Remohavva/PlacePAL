@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Assessed Data" section_id="2cd0d3e683a9c3145711b9c6feaad3ac" sys_domain="global" table="x_1958813_campus_0_student_profile" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>active_interventions</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 12:23:39</sys_created_on>
+            <sys_id>28d0d3e683a9c3145711b9c6feaad3d2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assessed Data" display_value="Assessed Data" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">2cd0d3e683a9c3145711b9c6feaad3ac</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 12:23:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>average_assessment_score</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 12:23:39</sys_created_on>
+            <sys_id>a4d0d3e683a9c3145711b9c6feaad3d3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assessed Data" display_value="Assessed Data" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">2cd0d3e683a9c3145711b9c6feaad3ac</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 12:23:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>open_skill_gaps</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 12:23:39</sys_created_on>
+            <sys_id>24d0d3e683a9c3145711b9c6feaad3d4</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assessed Data" display_value="Assessed Data" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">2cd0d3e683a9c3145711b9c6feaad3ac</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 12:23:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>total_certifications</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 12:23:39</sys_created_on>
+            <sys_id>a0d0d3e683a9c3145711b9c6feaad3d5</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assessed Data" display_value="Assessed Data" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">2cd0d3e683a9c3145711b9c6feaad3ac</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 12:23:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>recommended_drives</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 12:23:39</sys_created_on>
+            <sys_id>20d0d3e683a9c3145711b9c6feaad3d6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Assessed Data" display_value="Assessed Data" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">2cd0d3e683a9c3145711b9c6feaad3ac</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 12:23:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Assessed Data</caption>
+            <header>false</header>
+            <name>x_1958813_campus_0_student_profile</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 12:23:38</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2cd0d3e683a9c3145711b9c6feaad3ac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1958813_campus_0_student_profile</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+            <sys_update_name>sys_ui_section_2cd0d3e683a9c3145711b9c6feaad3ac</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 12:23:38</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

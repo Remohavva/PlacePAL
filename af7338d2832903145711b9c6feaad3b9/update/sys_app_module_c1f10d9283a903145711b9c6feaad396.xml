@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <application display_value="Campus Placement Readiness">9f5ad3c083f1cf145711b9c6feaad371</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>Certifications</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_1958813_campus_0_certification</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <require_confirmation>true</require_confirmation>
+        <roles>x_1958813_campus_0.admin,x_1958813_campus_0.placement officer,x_1958813_campus_0.student,x_1958813_campus_0.trainer,x_1958813_campus_0.user</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 07:23:49</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c1f10d9283a903145711b9c6feaad396</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Certifications</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+        <sys_update_name>sys_app_module_c1f10d9283a903145711b9c6feaad396</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 05:18:24</sys_updated_on>
+        <timeline_page/>
+        <title>Certifications</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+</record_update>

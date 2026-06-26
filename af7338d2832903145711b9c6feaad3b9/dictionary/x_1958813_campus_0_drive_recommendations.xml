@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="b34a8f6a8369c3145711b9c6feaad305" label="Drive Recommendations" max_length="40" name="x_1958813_campus_0_drive_recommendations" type="collection">
+        <element label="Recommendation Score" max_length="40" name="recommendation_score" type="integer"/>
+        <element label="Student Profile" max_length="32" name="student_profile" reference="x_1958813_campus_0_student_profile" type="reference"/>
+        <element label="Placement Drive" max_length="32" name="placement_drive" reference="x_1958813_campus_0_placement_drive" type="reference"/>
+        <element label="Recommendation Status" max_length="40" name="recommendation_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Strong Match" sequence="1" value="strong_match"/>
+                <element inactive_on_update="false" label="Recommended" sequence="0" value="recommended"/>
+                <element inactive_on_update="false" label="Not Recommended" sequence="2" value="not_recommended"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="placement_drive"/>
+        </index>
+        <index name="index2">
+            <element name="student_profile"/>
+        </index>
+    </element>
+</database>

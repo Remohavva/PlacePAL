@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="" section_id="db1bb416836903145711b9c6feaad36b" sys_domain="global" table="x_1958813_campus_0_drive_appllication" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>placement_drive</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 05:15:24</sys_created_on>
+            <sys_id>27ce29a683ad83145711b9c6feaad3a9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1958813_campus_0_drive_appllication" sys_domain="global" view="Default view">db1bb416836903145711b9c6feaad36b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 05:15:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>student_profile</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 05:15:24</sys_created_on>
+            <sys_id>a3ce29a683ad83145711b9c6feaad3aa</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1958813_campus_0_drive_appllication" sys_domain="global" view="Default view">db1bb416836903145711b9c6feaad36b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 05:15:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>application_status</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 05:15:24</sys_created_on>
+            <sys_id>23ce29a683ad83145711b9c6feaad3ab</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1958813_campus_0_drive_appllication" sys_domain="global" view="Default view">db1bb416836903145711b9c6feaad36b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 05:15:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>eligilibility_status</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 05:15:24</sys_created_on>
+            <sys_id>afce29a683ad83145711b9c6feaad3ab</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1958813_campus_0_drive_appllication" sys_domain="global" view="Default view">db1bb416836903145711b9c6feaad36b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 05:15:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>rejection_reason</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 05:15:24</sys_created_on>
+            <sys_id>2fce29a683ad83145711b9c6feaad3ac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1958813_campus_0_drive_appllication" sys_domain="global" view="Default view">db1bb416836903145711b9c6feaad36b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 05:15:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>remarks</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 05:15:24</sys_created_on>
+            <sys_id>abce29a683ad83145711b9c6feaad3ad</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="NULL" display_value="" name="x_1958813_campus_0_drive_appllication" sys_domain="global" view="Default view">db1bb416836903145711b9c6feaad36b</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 05:15:24</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption/>
+            <header>false</header>
+            <name>x_1958813_campus_0_drive_appllication</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-20 06:51:05</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>db1bb416836903145711b9c6feaad36b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1958813_campus_0_drive_appllication</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+            <sys_update_name>sys_ui_section_db1bb416836903145711b9c6feaad36b</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-20 06:51:05</sys_updated_on>
+            <sys_user/>
+            <title>true</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

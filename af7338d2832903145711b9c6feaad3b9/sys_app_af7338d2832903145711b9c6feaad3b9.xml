@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app">
+    <sys_app action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <can_edit_in_studio>true</can_edit_in_studio>
+        <enforce_license>none</enforce_license>
+        <guided_setup_guid/>
+        <hide_on_ui>false</hide_on_ui>
+        <ide_created>SNS</ide_created>
+        <installed_as_dependency>false</installed_as_dependency>
+        <js_level>es_latest</js_level>
+        <licensable>true</licensable>
+        <license/>
+        <license_category>none</license_category>
+        <license_definition/>
+        <license_model>none</license_model>
+        <logo>5c8378d2832903145711b9c6feaad369</logo>
+        <menu/>
+        <name>Campus Placement Readiness Application</name>
+        <package_json/>
+        <private>false</private>
+        <restrict_table_access>false</restrict_table_access>
+        <runtime_access_tracking>permissive</runtime_access_tracking>
+        <scope>x_1958813_campus_0</scope>
+        <scoped_administration>false</scoped_administration>
+        <short_description/>
+        <source>x_1958813_campus_0</source>
+        <store_correlation_id/>
+        <store_url/>
+        <subscription_entitlement/>
+        <sys_class_name>sys_app</sys_class_name>
+        <sys_code/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 06:17:47</sys_created_on>
+        <sys_id>af7338d2832903145711b9c6feaad3b9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 06:17:51</sys_updated_on>
+        <template/>
+        <trackable>true</trackable>
+        <uninstall_blocked>false</uninstall_blocked>
+        <user_role/>
+        <vendor/>
+        <vendor_prefix/>
+        <version>1.0.0</version>
+    </sys_app>
+    <sys_translated_text action="delete_multiple" query="documentkey=af7338d2832903145711b9c6feaad3b9"/>
+    <sys_attachment action="INSERT_OR_UPDATE">
+        <average_image_color/>
+        <chunk_size_bytes>700000</chunk_size_bytes>
+        <compressed>true</compressed>
+        <content_type>image/png</content_type>
+        <file_name>download.png</file_name>
+        <hash>934cb5ea2170ca215409e2a0b95d74aafc40ca55e7e3d3118f7bad2c2a6dcc1a</hash>
+        <image_height>148</image_height>
+        <image_width>150</image_width>
+        <size_bytes>1554</size_bytes>
+        <size_compressed>1577</size_compressed>
+        <state>available</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 06:17:50</sys_created_on>
+        <sys_id>5c8378d2832903145711b9c6feaad369</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 06:17:51</sys_updated_on>
+        <table_name>sys_app</table_name>
+        <table_sys_id>af7338d2832903145711b9c6feaad3b9</table_sys_id>
+    </sys_attachment>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>H4sIAAAAAAAA/w==</data>
+        <length>16</length>
+        <position>0</position>
+        <sys_attachment display_value="download.png" sys_id="5c8378d2832903145711b9c6feaad369">5c8378d2832903145711b9c6feaad369</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 06:17:50</sys_created_on>
+        <sys_id>9c8378d2832903145711b9c6feaad369</sys_id>
+    </sys_attachment_doc>
+    <sys_attachment_doc action="INSERT_OR_UPDATE">
+        <data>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</data>
+        <length>2092</length>
+        <position>1</position>
+        <sys_attachment display_value="download.png" sys_id="5c8378d2832903145711b9c6feaad369">5c8378d2832903145711b9c6feaad369</sys_attachment>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 06:17:50</sys_created_on>
+        <sys_id>508378d2832903145711b9c6feaad36a</sys_id>
+    </sys_attachment_doc>
+</record_update>

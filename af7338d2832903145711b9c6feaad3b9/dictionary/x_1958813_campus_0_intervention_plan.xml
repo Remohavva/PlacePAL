@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="d2895152836d03145711b9c6feaad362" label="Intervention Plan" max_length="40" name="x_1958813_campus_0_intervention_plan" type="collection">
+        <element label="Completion Notes" max_length="40" name="completion_notes" type="string"/>
+        <element label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Assigned" sequence="0" value="assigned"/>
+                <element inactive_on_update="false" label="Completed" sequence="2" value="completed"/>
+                <element inactive_on_update="false" label="Overdue" sequence="3" value="overdue"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+            </choice>
+        </element>
+        <element label="Intervention Type" max_length="40" name="intervention_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="DSA Practice" sequence="1" value="dsa_practice"/>
+                <element inactive_on_update="false" label="Aptitude Training" sequence="5" value="aptitude_training"/>
+                <element inactive_on_update="false" label="Mock Interview" sequence="0" value="mock_interview"/>
+                <element inactive_on_update="false" label="Communication Training" sequence="2" value="communication_training"/>
+                <element inactive_on_update="false" label="Resume Review" sequence="3" value="resume_review"/>
+                <element inactive_on_update="false" label="Certification" sequence="4" value="certification"/>
+            </choice>
+        </element>
+        <element label="Description" max_length="40" name="description" type="string"/>
+        <element label="Student Profile" max_length="32" name="student_profile" reference="x_1958813_campus_0_student_profile" type="reference"/>
+        <element label="Assigned By" max_length="32" name="assigned_by" reference="sys_user" type="reference"/>
+        <element label="Due Date" max_length="40" name="due_date" type="glide_date"/>
+        <index name="index">
+            <element name="assigned_by"/>
+        </index>
+        <index name="index2">
+            <element name="student_profile"/>
+        </index>
+    </element>
+</database>

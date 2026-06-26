@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="INSERT_OR_UPDATE">
+        <action_name/>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>true</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <format_for_configurable_workspace>false</format_for_configurable_workspace>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Generate Intervention Plan</name>
+        <onclick/>
+        <order>100</order>
+        <script><![CDATA[var createdCount = 0;
+
+// Missing Resume
+if (!current.resume_uploaded) {
+
+    var gr1 = new GlideRecord('x_1958813_campus_0_intervention_plan');
+
+    gr1.initialize();
+    gr1.student_profile = current.sys_id;
+    gr1.intervention_type = 'Resume Review';
+    gr1.description = 'Upload and improve resume';
+    gr1.statuss = 'assigned';
+
+    gr1.insert();
+
+    createdCount++;
+}
+
+// Missing GitHub
+if (gs.nil(current.github_url)) {
+
+    var gr2 = new GlideRecord('x_1958813_campus_0_intervention_plan');
+
+    gr2.initialize();
+    gr2.student_profile = current.sys_id;
+    gr2.intervention_type = 'DSA Practice';
+    gr2.description = 'Create GitHub profile and upload projects';
+    gr2.statuss = 'assigned';
+
+    gr2.insert();
+
+    createdCount++;
+}
+
+// Low Readiness
+if (current.readiness_score < 50) {
+
+    var gr3 = new GlideRecord('x_1958813_campus_0_intervention_plan');
+
+    gr3.initialize();
+    gr3.student_profile = current.sys_id;
+    gr3.intervention_type = 'Communication Training';
+    gr3.description = 'Improve placement readiness score';
+    gr3.statuss = 'assigned';
+
+    gr3.insert();
+
+    createdCount++;
+}
+
+gs.addInfoMessage(
+    createdCount + ' intervention plans created'
+);
+
+action.setRedirectURL(current);]]></script>
+        <show_insert>true</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>true</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 11:42:34</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a0ad711a836143145711b9c6feaad315</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>Generate Intervention Plan</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+        <sys_update_name>sys_ui_action_a0ad711a836143145711b9c6feaad315</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-21 11:36:52</sys_updated_on>
+        <table>x_1958813_campus_0_student_profile</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+</record_update>

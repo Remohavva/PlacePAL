@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="a29657c883b1cf145711b9c6feaad37f" label="Placement Statistics" max_length="40" name="x_1958813_campus_0_placement_statistics" type="collection">
+        <element label="Total Students" max_length="40" name="total_students" type="integer"/>
+        <element label="Average Package" max_length="38" name="average_package" type="decimal"/>
+        <element label="Highest Package" max_length="38" name="highest_package" type="decimal"/>
+        <element label="Eligible Students" max_length="40" name="eligible_students" type="integer"/>
+        <element label="Placed Students" max_length="40" name="placed_students" type="integer"/>
+        <element label="Placement Percentage" max_length="38" name="placement_percentage" type="decimal"/>
+    </element>
+</database>

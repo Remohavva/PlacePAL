@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7b49b012836903145711b9c6feaad372" label="Assessment" max_length="40" name="x_1958813_campus_0_assessment" type="collection">
+        <element label="Date Taken" max_length="40" name="date_taken" type="glide_date"/>
+        <element label="Assessment Type" max_length="40" name="assessment_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Technical" sequence="3" value="technical"/>
+                <element inactive_on_update="false" label="Aptitude" sequence="1" value="aptitude"/>
+                <element inactive_on_update="false" label="Communication" sequence="2" value="communication"/>
+                <element inactive_on_update="false" label="Coding" sequence="0" value="coding"/>
+            </choice>
+        </element>
+        <element label="Student Profile" max_length="32" name="student_profile" reference="x_1958813_campus_0_student_profile" type="reference"/>
+        <element label="Maximum Score" max_length="40" name="maximum_score" type="integer"/>
+        <index name="index">
+            <element name="student_profile"/>
+        </index>
+    </element>
+</database>

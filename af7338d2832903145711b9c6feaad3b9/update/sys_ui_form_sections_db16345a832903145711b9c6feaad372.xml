@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="db16345a832903145711b9c6feaad372" sys_domain="global" table="x_1958813_campus_0_student_profile" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-20 06:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>df16345a832903145711b9c6feaad3b6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1958813_campus_0_student_profile" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">db16345a832903145711b9c6feaad372</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">4e047816832903145711b9c6feaad347</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-20 06:29:14</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-20 06:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d716345a832903145711b9c6feaad3b8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1958813_campus_0_student_profile" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">db16345a832903145711b9c6feaad372</sys_ui_form>
+            <sys_ui_section caption="Grade" display_value="Grade" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">1316345a832903145711b9c6feaad36e</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-20 06:29:14</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-20 06:29:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>6716345a832903145711b9c6feaad3d8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1958813_campus_0_student_profile" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">db16345a832903145711b9c6feaad372</sys_ui_form>
+            <sys_ui_section caption="Placement Details and Score" display_value="Placement Details and Score" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">9b16345a832903145711b9c6feaad36f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-20 06:29:15</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-20 06:29:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2b16345a832903145711b9c6feaad3df</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1958813_campus_0_student_profile" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">db16345a832903145711b9c6feaad372</sys_ui_form>
+            <sys_ui_section caption="Links" display_value="Links" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">1716345a832903145711b9c6feaad371</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-20 06:29:15</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 12:23:39</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>64d0d3e683a9c3145711b9c6feaad3cb</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1958813_campus_0_student_profile" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">db16345a832903145711b9c6feaad372</sys_ui_form>
+            <sys_ui_section caption="Assessed Data" display_value="Assessed Data" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">2cd0d3e683a9c3145711b9c6feaad3ac</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 12:23:39</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1958813_campus_0_student_profile</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-20 06:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>db16345a832903145711b9c6feaad372</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1958813_campus_0_student_profile</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+            <sys_update_name>sys_ui_form_sections_db16345a832903145711b9c6feaad372</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-20 06:29:14</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

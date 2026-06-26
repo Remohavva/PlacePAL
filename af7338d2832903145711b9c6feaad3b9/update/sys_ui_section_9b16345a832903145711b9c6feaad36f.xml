@@ -1,0 +1,113 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Placement Details and Score" section_id="9b16345a832903145711b9c6feaad36f" sys_domain="global" table="x_1958813_campus_0_student_profile" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>placement_status</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 04:44:39</sys_created_on>
+            <sys_id>4dc7292a836d83145711b9c6feaad349</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Placement Details and Score" display_value="Placement Details and Score" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">9b16345a832903145711b9c6feaad36f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 04:44:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>readiness_score</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 04:44:39</sys_created_on>
+            <sys_id>05c7292a836d83145711b9c6feaad34b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Placement Details and Score" display_value="Placement Details and Score" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">9b16345a832903145711b9c6feaad36f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 04:44:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>last_calculated</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 04:44:39</sys_created_on>
+            <sys_id>81c7292a836d83145711b9c6feaad34c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Placement Details and Score" display_value="Placement Details and Score" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">9b16345a832903145711b9c6feaad36f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 04:44:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>placement_readiness</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 04:44:39</sys_created_on>
+            <sys_id>01c7292a836d83145711b9c6feaad34d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Placement Details and Score" display_value="Placement Details and Score" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">9b16345a832903145711b9c6feaad36f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 04:44:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>resume_uploaded</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 04:44:39</sys_created_on>
+            <sys_id>8dc7292a836d83145711b9c6feaad34d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Placement Details and Score" display_value="Placement Details and Score" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">9b16345a832903145711b9c6feaad36f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 04:44:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>risk_level</element>
+            <position>5</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-21 04:44:39</sys_created_on>
+            <sys_id>0dc7292a836d83145711b9c6feaad34e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Placement Details and Score" display_value="Placement Details and Score" name="x_1958813_campus_0_student_profile" sys_domain="global" view="Default view">9b16345a832903145711b9c6feaad36f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-21 04:44:39</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Placement Details and Score</caption>
+            <header>false</header>
+            <name>x_1958813_campus_0_student_profile</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-06-20 06:29:14</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>9b16345a832903145711b9c6feaad36f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1958813_campus_0_student_profile</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+            <sys_update_name>sys_ui_section_9b16345a832903145711b9c6feaad36f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-06-20 06:29:14</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>

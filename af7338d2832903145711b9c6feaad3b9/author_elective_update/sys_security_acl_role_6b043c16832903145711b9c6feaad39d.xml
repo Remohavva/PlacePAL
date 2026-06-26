@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 06:20:14</sys_created_on>
+        <sys_id>6b043c16832903145711b9c6feaad39d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1958813_campus_0_student_profile.x_1958813_campus_0.student</sys_name>
+        <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+        <sys_security_acl display_value="x_1958813_campus_0_student_profile">eb04f816832903145711b9c6feaad33b</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_6b043c16832903145711b9c6feaad39d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 06:20:14</sys_updated_on>
+        <sys_user_role display_value="x_1958813_campus_0.student" name="x_1958813_campus_0.student">337338d2832903145711b9c6feaad3f8</sys_user_role>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</application>
+        <file_path/>
+        <instance_id>2f411321dbd2fd9c02022a5913961959</instance_id>
+        <instance_name>dev203732</instance_name>
+        <name>sys_security_acl_role_6b043c16832903145711b9c6feaad39d</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-06-20 06:20:14</sys_created_on><sys_id>6b043c16832903145711b9c6feaad39d</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1958813_campus_0_student_profile.x_1958813_campus_0.student</sys_name><sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package><sys_policy/><sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope><sys_security_acl display_value="x_1958813_campus_0_student_profile">eb04f816832903145711b9c6feaad33b</sys_security_acl><sys_update_name>sys_security_acl_role_6b043c16832903145711b9c6feaad39d</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-06-20 06:20:14</sys_updated_on><sys_user_role display_value="x_1958813_campus_0.student" name="x_1958813_campus_0.student">337338d2832903145711b9c6feaad3f8</sys_user_role></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-376603650</payload_hash>
+        <record_name>x_1958813_campus_0_student_profile.x_1958813_campus_0.student</record_name>
+        <reverted_from/>
+        <source>3b7338d2832903145711b9c6feaad3cd</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-20 06:20:14</sys_created_on>
+        <sys_id>6f043c16832903145711b9c6feaad3a2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>19ee3afe0ea0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-20 06:20:14</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>2f043c16f1290314ce042576439b95a1</update_guid>
+        <update_guid_history>2f043c16f1290314ce042576439b95a1:-376603650</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="x_1958813_campus_0_student_profile.x_1958813_campus_0.student">8c91374083b5cf145711b9c6feaad331</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-06-26 06:37:35</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>469a4478e62e43bf9228e67a22dc5b61</sys_id>
+        <sys_metadata>6b043c16832903145711b9c6feaad39d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1958813_campus_0_student_profile.x_1958813_campus_0.student</sys_name>
+        <sys_package display_value="Campus Placement Readiness Application" source="x_1958813_campus_0">af7338d2832903145711b9c6feaad3b9</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="Campus Placement Readiness Application">af7338d2832903145711b9c6feaad3b9</sys_scope>
+        <sys_scope_delete display_value="">1e9a1813642d4c80acb4baf34bf307c4</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_6b043c16832903145711b9c6feaad39d</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_6b043c16832903145711b9c6feaad39d">6f043c16832903145711b9c6feaad3a2</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-06-26 06:37:35</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

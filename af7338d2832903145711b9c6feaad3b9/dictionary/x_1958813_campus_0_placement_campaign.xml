@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="7f41d72a83a9c3145711b9c6feaad3db" label="Placement Campaign" max_length="40" name="x_1958813_campus_0_placement_campaign" type="collection">
+        <element label="Target Students" max_length="40" name="target_students" type="integer"/>
+        <element label="Drive Date" max_length="40" name="drive_date" type="glide_date"/>
+        <element label="Selected Students" max_length="40" name="selected_students" type="integer"/>
+        <element label="Applied Students" max_length="40" name="applied_students" type="integer"/>
+        <element label="Company" max_length="40" name="company" type="string"/>
+        <element label="Placement Officer" max_length="32" name="placement_officer" reference="sys_user" type="reference"/>
+        <element label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Open" sequence="1" value="open"/>
+                <element inactive_on_update="false" label="Planned" sequence="0" value="planned"/>
+                <element inactive_on_update="false" label="In Progress" sequence="2" value="in_progress"/>
+                <element inactive_on_update="false" label="Completed" sequence="3" value="completed"/>
+                <element inactive_on_update="false" label="Cancelled" sequence="4" value="cancelled"/>
+            </choice>
+        </element>
+        <element label="Notes" max_length="40" name="notes" type="journal"/>
+        <element label="Eligible Students" max_length="40" name="eligible_students" type="integer"/>
+        <index name="index">
+            <element name="placement_officer"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="093af092836903145711b9c6feaad389" label="Placement Drive" max_length="40" name="x_1958813_campus_0_placement_drive" type="collection">
+        <element label="Minimum CGPA" max_length="38" name="minimum_cgpa" type="decimal"/>
+        <element label="Minimum Readiness Score" max_length="40" name="minimum_readiness_score" type="integer"/>
+        <element label="Status" max_length="40" name="status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Completed" sequence="0" value="completed"/>
+                <element inactive_on_update="false" label="In Progress" sequence="1" value="in_progress"/>
+                <element inactive_on_update="false" label="Not Started Yet" sequence="2" value="not_started_yet"/>
+            </choice>
+        </element>
+        <element label="Drive Date" max_length="40" name="drive_date" type="glide_date"/>
+        <element label="Required Skills" max_length="40" name="required_skills" type="string"/>
+        <element label="Required Certifications" max_length="40" name="required_certifications" type="string"/>
+        <element label="Active" max_length="40" name="active" type="boolean"/>
+        <element label="Company Name" max_length="40" name="company_name" type="string"/>
+    </element>
+</database>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="3528785e832903145711b9c6feaad335" label="Certification" max_length="40" name="x_1958813_campus_0_certification" type="collection">
+        <element label="Verified" max_length="40" name="verified" type="boolean"/>
+        <element label="Completion Date" max_length="40" name="completion_date" type="glide_date"/>
+        <element label="Provider" max_length="40" name="provider" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Azure" sequence="3" value="azure"/>
+                <element inactive_on_update="false" label="Others" sequence="4" value="others"/>
+                <element inactive_on_update="false" label="ServiceNow" sequence="1" value="servicenow"/>
+                <element inactive_on_update="false" label="AWS" sequence="0" value="aws"/>
+                <element inactive_on_update="false" label="CCNA" sequence="2" value="ccna"/>
+            </choice>
+        </element>
+        <element label="Student Profile" max_length="32" name="student_profile" reference="x_1958813_campus_0_student_profile" type="reference"/>
+        <element label="Certification Name" max_length="40" name="certification_name" type="string"/>
+        <element label="Score" max_length="40" name="score" type="integer"/>
+        <index name="index">
+            <element name="student_profile"/>
+        </index>
+    </element>
+</database>

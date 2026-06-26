@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="fa1b7416836903145711b9c6feaad3ef" label="Drive Appllication" max_length="40" name="x_1958813_campus_0_drive_appllication" type="collection">
+        <element label="Eligibility Status" max_length="40" name="eligilibility_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Eligible" sequence="0" value="eligible"/>
+                <element inactive_on_update="false" label="Not Eligible" sequence="1" value="not_eligible"/>
+            </choice>
+        </element>
+        <element label="Student Profile" max_length="32" name="student_profile" reference="x_1958813_campus_0_student_profile" type="reference"/>
+        <element label="Rejection Reason" max_length="40" name="rejection_reason" type="string"/>
+        <element label="Placement Drive" max_length="32" name="placement_drive" reference="x_1958813_campus_0_placement_drive" type="reference"/>
+        <element label="Remarks" max_length="40" name="remarks" type="string"/>
+        <element label="Application Status" max_length="40" name="application_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Shortlisted" sequence="1" value="shortlisted"/>
+                <element inactive_on_update="false" label="Rejected" sequence="2" value="rejected"/>
+                <element inactive_on_update="false" label="Applied" sequence="0" value="applied"/>
+                <element inactive_on_update="false" label="Selected" sequence="3" value="selected"/>
+            </choice>
+        </element>
+        <index name="index">
+            <element name="placement_drive"/>
+        </index>
+        <index name="index2">
+            <element name="student_profile"/>
+        </index>
+    </element>
+</database>
